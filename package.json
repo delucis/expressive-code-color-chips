@@ -6,7 +6,7 @@
 	"license": "MIT",
 	"packageManager": "pnpm@11.29.1",
 	"devDependencies": {
-		"tsdown": "^0.23.7"
+		"tsdown": "^0.23.10"
 	},
 	"dependencies": {
 		"@changesets/changelog-github": "^2.0.1",
