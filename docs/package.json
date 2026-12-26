@@ -12,8 +12,8 @@
 	},
 	"dependencies": {
 		"@astrojs/check": "^0.9.12",
-		"@astrojs/starlight": "^0.43.2",
-		"astro": "^7.4.13",
+		"@astrojs/starlight": "^0.43.4",
+		"astro": "^7.5.3",
 		"expressive-code-color-chips": "*",
 		"sharp": "^0.35.6",
 		"starlight-package-managers": "^0.13.1",
